@@ -35,7 +35,7 @@
     "openzeppelin-solidity": "2.4.0"
   },
   "devDependencies": {
-    "@celo/contractkit": "^1.0.1",
+    "@celo/contractkit": "^10.0.3",
     "@openzeppelin/test-environment": "^0.1.9",
     "@openzeppelin/test-helpers": "^0.5.5",
     "@truffle/hdwallet-provider": "^2.0.10",
