@@ -3,7 +3,7 @@
     "concat-stream": "^2.0.0",
     "toml": "^3.0.0",
     "tomlify-j0.4": "^3.0.0",
-    "@truffle/hdwallet-provider": "^1.0.38",
-    "web3": "1.2.9"
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "web3": "4.16.0"
   }
 }
