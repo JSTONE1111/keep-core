@@ -32,7 +32,7 @@
   "homepage": "https://github.com/keep-network/keep-core/contracts/solidity-v1",
   "dependencies": {
     "@openzeppelin/upgrades": "^2.7.2",
-    "openzeppelin-solidity": "2.4.0"
+    "openzeppelin-solidity": "3.4.2"
   },
   "devDependencies": {
     "@celo/contractkit": "^1.0.1",
